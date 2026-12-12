@@ -1,0 +1,1617 @@
+{
+  "claims": [
+    {
+      "text": "Ingesting \"a tablespoon\" of fruit syrup every 15 minutes for an hour can help someone dealing with vomiting or diarrhea.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/peach-syrup-stomach-flu/",
+          "title": "Can Peach Syrup Help Treat the 'Stomach Flu'?",
+          "reviewDate": "2018-12-27T05:47:00Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The U.S. State Department biographies for President Donald Trump and Vice President Mike Pence stated that their terms \"ended on 2021-01-11 19:40:41.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-term-bio/",
+          "title": "Did the State Department Website Say Trump's Term Ended on Jan. 11, 2021?",
+          "reviewDate": "2021-01-11T05:00:49Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A newly sworn-in U.S. House Republican majority in 2023 will vote on a bill that would abolish the IRS.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/republicans-vote-abolish-irs/",
+          "title": "Are House Republicans Planning To Vote on Abolishing the IRS?",
+          "reviewDate": "2023-01-11T16:53:39Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The storyline of \"I Am Legend\" takes place in 2021 and centers on a zombie outbreak that was caused by a vaccine.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/i-am-legend-zombie/",
+          "title": "Was 'I Am Legend' Set in 2021?",
+          "reviewDate": "2021-01-12T00:46:42Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "An image shows a pumpkin spice bologna product from Oscar Mayer.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/oscar-mayer-offer-pumpkin-spice-bologna/",
+          "title": "Does Oscar Mayer Offer Pumpkin Spice Bologna?",
+          "reviewDate": "2018-09-06T02:55:54Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "After news reports said former U.S. President Barack Obama was planning to host \"hundreds\" of people for his 60th birthday party in early August 2021, he reduced the guest list to just family and close friends.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/obama-covid-birthday-party/",
+          "title": "Did Obama Scale Back 'Massive' 60th Birthday Party Due to COVID-19 Concerns?",
+          "reviewDate": "2021-08-04T03:04:34Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The San Andreas fault is on the move, signaling that a massive earthquake might be imminent.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/motion-san-andreas-fault/",
+          "title": "'Large-Scale Motion' Detected at San Andreas Fault",
+          "reviewDate": "2016-06-23T12:28:12Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Some Parmesan cheeses are made using the stomach linings of baby cows.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/parmesan-cheese-stomach-lining-calves/",
+          "title": "Is Parmesan Cheese Made Using the Stomach Linings of Calves?",
+          "reviewDate": "2023-04-15T09:00:01Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Donald Trump leveled the same criticisms against President Barack Obama over Syrian strikes that were later used against him.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/donald-trump-tweet-warnings-obama-ordering-syrian-airstrikes/",
+          "title": "Did Donald Trump Tweet Warnings About Obama Ordering Syrian Airstrikes?",
+          "reviewDate": "2018-04-16T07:08:55Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Women in Allied countries during World War II wore red lipstick because Germany's Nazi Chancellor Adolf Hitler hated it.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/women-wore-red-lipstick-hitler/",
+          "title": "Allied and Resistance Women Wore Red Lipstick Because Hitler Hated It?",
+          "reviewDate": "2024-05-04T11:00:04Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Melania Trump wore a dress designed by Alexander McQueen that featured drawings by victims of child sexual abuse.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/melania-alexander-mcqueen-dress/",
+          "title": "Did Melania Trump's Dress Feature Drawings by Victims of Sexual Abuse?",
+          "reviewDate": "2020-07-06T02:29:30Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In March 2026, BlackRock \"quietly filed\" to acquire $22 billion worth of single-family homes across 14 U.S. states, amounting to roughly 47,000 houses that \"will never be available for normal Americans to buy.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/blackrock-single-family-homes/",
+          "title": "Don't buy claim BlackRock 'quietly filed' to acquire $22B in single-family homes across 14 states",
+          "reviewDate": "2026-03-30T04:00:06Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A still from the movie \"Saw\" shows a phone displaying the date 9/10/2001.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/saw-take-place-day-before-9-11/",
+          "title": "Did 'Saw' Take Place the Day Before 9/11?",
+          "reviewDate": "2021-05-18T07:50:27Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Democratic presidential candidate Joe Biden said U.S. taxpayers have an obligation to fund health care for 11 million \"illegal immigrants.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/biden-undocumented-healthcare/",
+          "title": "Did Biden Say Taxpayers Must Fund Health Care for 'Illegal Immigrants'?",
+          "reviewDate": "2020-07-17T09:20:54Z",
+          "textualRating": "Mostly False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Diets tailored to one<U+2019>s specific blood type are capable of reducing myriad ailments, improving digestion, enabling weight loss, and providing increased energy.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/blood-type-diets-actually-rooted-science/",
+          "title": "Are 'Blood Type Diets' Actually Rooted In Any Science?",
+          "reviewDate": "2016-12-09T10:06:50Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A Twitter user scolded Vitalina Batsarashkina for shooting a pistol one-handed, even though she is a double Olympic champion, and the sport's rules require that stance.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/vitalina-batsarashkina-olympic-shooter-one-hand-stance/",
+          "title": "Did Twitter User Scold Olympic Champion Shooter for One-Handed Stance?",
+          "reviewDate": "2021-07-30T01:35:37Z",
+          "textualRating": "Correct Attribution",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows a mermaid skeleton found in Bulgaria.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/mermaid-skeleton/",
+          "title": "FACT CHECK: Was a Mermaid Skeleton Found in Bulgaria?",
+          "reviewDate": "2012-07-14T21:31:32Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Two images posted to X in September 2024 authentically show U.S. President-elect Donald Trump pictured with rapper Sean <U+201C>Diddy<U+201D> Combs and financier Jeffrey Epstein.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/photos-trump-combs-epstein/",
+          "title": "Photos of Trump Alongside Diddy, Epstein Are Real",
+          "reviewDate": "2024-12-05T16:00:21Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Photographs show Peng Shuilin, a Chinese man who lost the lower half of his body in an automobile accident.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/peng-shuilin/",
+          "title": "Half Man-Half Price Store",
+          "reviewDate": "2014-10-07T11:24:14Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A teacher used a hallway full of balloons to teach students an illustrative lesson about happiness.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/teacher-fills-hallway-balloons/",
+          "title": "Teacher Fills Hallway with Balloons to Give Students Happiness Lesson?",
+          "reviewDate": "2020-12-14T05:29:59Z",
+          "textualRating": "Legend",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Dejywan Floyd, who was charged with first-degree murder in April 2021, is the younger brother of George Floyd, who died after a police officer knelt on his neck for more than nine minutes in May 2020.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/dejywan-floyd-george-floyd-brother/",
+          "title": "Dejywan Floyd Is Not George Floyd's Brother",
+          "reviewDate": "2021-04-13T02:23:56Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Historically, U.S. plumbers have received more calls for help on the day after Thanksgiving than on any other day of the year.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/plumbers-day-after-thanksgiving/",
+          "title": "Is a Plumber's Busiest Day the Friday After Thanksgiving?",
+          "reviewDate": "2022-11-25T09:00:02Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows a \"Your Health Is Not More Important Than My Liberties!\" message displayed on an automobile window at a protest calling for the loosening of COVID-19 social-distancing restrictions.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/lockdown-protest-car-message/",
+          "title": "Is This a Real Message Displayed at COVID-19 Anti-Lockdown Protest?",
+          "reviewDate": "2020-04-24T09:30:04Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A list of 'You may be a Muslim' jokes originated with comedian Jeff Foxworthy.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/you-may-be-a-muslim/",
+          "title": "Is a List of 'You May Be a Muslim' Jokes the Work of Jeff Foxworthy?",
+          "reviewDate": "2010-11-14T18:03:04Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video clip shows a wind turbine exploding during high winds.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/wind-turbine-explosion/",
+          "title": "FACT CHECK: Does This Video Show a Wind Turbine Explosion?",
+          "reviewDate": "2008-08-22T05:00:00Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "U.S. President Joe Biden said: \"Hell, I like all people. White, LGBTQ, even some colored folk.\" He also said: \"Negroes should not be allowed to hold positions of power in government.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/biden-negroes-colored-quotes/",
+          "title": "Did Biden Say He Liked 'Colored Folk' and That 'Negroes' Shouldn't Hold Power?",
+          "reviewDate": "2021-03-19T05:07:16Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A screenshot authentically shows a March 21, 2026, Truth Social post by U.S. President Donald Trump saying he was \"glad\" former FBI director and special counsel Robert Mueller had died.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-robert-mueller-post/",
+          "title": "Did Trump say he was 'glad' Robert Mueller died?",
+          "reviewDate": "2026-03-23T11:30:56Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A 23-year-old Ohio woman died after her head became trapped between her vehicle door and its frame after colliding with the payment machine in a parking garage.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/woman-dies-head-trapped-car-garage/",
+          "title": "Did Woman Die After Trapping Her Head in Car Door at Garage Kiosk?",
+          "reviewDate": "2021-01-22T05:55:59Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The U.S. Department of Energy blocked a request from Texas officials to suspend environmental obligations in order to maximize power generation during a February 2021 winter storm.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/biden-department-of-energy-block-texas-power/",
+          "title": "Did Biden's Dept. of Energy Block Texas from Increasing Power?",
+          "reviewDate": "2021-02-23T05:56:53Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "U.S. President Donald Trump said that the stock market would \"crash\" if Joe Biden was elected president.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-stock-market-prediction/",
+          "title": "Did Trump Say the Stock Market Would 'Crash' If Biden Won Election?",
+          "reviewDate": "2020-11-24T06:49:10Z",
+          "textualRating": "Correct Attribution",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In 2003, Facebook founder Mark Zuckerberg stole the program from a classmate, Chris Hughes. Hughes went missing not long after, and Zuckerberg passed off Facebook as his own invention.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/zuckerberg-facebook-chris-hughes/",
+          "title": "Mark Zuckerberg Didn't Steal Facebook From Co-Founder Chris Hughes",
+          "reviewDate": "2025-01-14T13:27:34Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows a Canadian flag displayed across Niagara Falls for Canada Day, July 1, in 2019.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/canadian-flag-on-niagara-falls/",
+          "title": "Was the Canadian Flag Displayed Across Niagara Falls?",
+          "reviewDate": "2019-07-02T07:53:38Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Former Led Zeppelin singer Robert Plant visited Texas and built or donated \"shelter homes\" for Texas flood victims.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/texas-floods-robert-plant/",
+          "title": "Led Zeppelin singer Robert Plant visited Texas to build shelters for flood victims?",
+          "reviewDate": "2025-07-14T13:07:48Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The U.S. Department of Justice's documents released in January 2026 pertaining to Jeffrey Epstein contain evidence that Ellen DeGeneres is a cannibal.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/ellen-degeneres-cannibalism-epstein/",
+          "title": "Epstein files don't show Ellen DeGeneres is a cannibal",
+          "reviewDate": "2026-02-16T15:27:12Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In September 2025, singer-songwriter Ed Sheeran released a tribute song honoring slain conservative activist Charlie Kirk.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/ed-sheeran-charlie-kirk-song/",
+          "title": "Ed Sheeran isn't behind Charlie Kirk tribute song shared online",
+          "reviewDate": "2025-09-17T04:00:05Z",
+          "textualRating": "Fake",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A man was hospitalized in December 2018 after an Apple Airpod exploded in his ear.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/airpods-explode-hospital/",
+          "title": "Was a Man Hospitalized After His Apple Airpods Exploded in His Ear?",
+          "reviewDate": "2018-12-27T05:14:02Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "This is a genuine photograph of a \"toyger kitten.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/is-this-toyger-kitten-photo-real/",
+          "title": "Is This 'Toyger Kitten' Photo Real?",
+          "reviewDate": "2021-02-25T06:48:20Z",
+          "textualRating": "Mostly False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Congress \"quietly\" passed legislation allowing authorities to raid private property with no warrant.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/did-congress-pass-bill-warrantless-searches/",
+          "title": "FACT CHECK: Did Congress 'Quietly' Pass a Bill Allowing Warrantless Searches of Homes?",
+          "reviewDate": "2017-08-28T13:17:58Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Attendees were prohibited from bringing toasters to Trump rallies.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/toasters-prohibited-trump-rallies/",
+          "title": "Are Toasters Prohibited at Trump Rallies?",
+          "reviewDate": "2021-08-23T06:48:00Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "President Obama is giving food stamp recipients a bonus $1,000 per month for three months.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/president-obama-is-giving-1000-per-month-to-food-stamp-recipients/",
+          "title": "President Obama is Giving $1,000 per Month to Food Stamp Recipients",
+          "reviewDate": "2016-06-27T07:33:40Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "President Trump gave a talk during the COVID-19 pandemic in which he remonstrated about showers and dishwashers not functioning properly due to low-flow standards.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-showers-dishwashers/",
+          "title": "Did Trump Decry Low-Flow Showers and Dishwashers During a Pandemic?",
+          "reviewDate": "2020-07-20T09:58:53Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video shows hundreds of people getting knocked over by a giant rotating bar.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/people-versus-rotating-bar/",
+          "title": "The People Versus the Rotating Bar",
+          "reviewDate": "2017-01-09T10:32:13Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Heather Holland, a 38-year-old grade school teacher in Willow Park, Texas, died because she couldn't afford the co-pay for her flu medication.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/heather-holland-died-flu-medicine/",
+          "title": "FACT CHECK: Did a Texas Teacher Named Heather Holland Die Because She Couldn't Afford Flu Medicine?",
+          "reviewDate": "2018-02-12T05:56:56Z",
+          "textualRating": "Mostly False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The suspect in an alleged assassination attempt on Donald Trump in September 2024, Ryan Routh, appeared in a BlackRock commercial.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/ryan-routh-blackrock-commercial/",
+          "title": "Did 2nd Would-Be Trump Assassin Appear In Commercial for BlackRock?",
+          "reviewDate": "2024-09-20T04:00:02Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        },
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-shooter-blackrock-commercial/",
+          "title": "2nd Would-Be Trump Assassin Didn't Appear in BlackRock Commercial",
+          "reviewDate": "2024-09-16T13:05:50Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Schools in the UK no longer teach about the Holocaust for fear of offending Muslim students.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/holocaust-teaching-ban-uk/",
+          "title": "Is There a Holocaust Teaching Ban in the UK?",
+          "reviewDate": "2007-04-15T16:30:12Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A picture showing two children walking in public past four naked men standing next to bikes was captured at a Pride-themed event in June 2023.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/naked-men-bikes-children-photo/",
+          "title": "Photo of Children Walking Past Naked Men Is from 2017 London Bike Event, Not Pride",
+          "reviewDate": "2023-06-29T14:57:09Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In 2022, the U.S. Supreme Court 'signed a verdict to impeach' House Speaker Nancy Pelosi.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/supreme-court-impeach-pelosi/",
+          "title": "No, the US Supreme Court Did Not 'Sign a Verdict' to Impeach Pelosi",
+          "reviewDate": "2022-07-27T01:31:11Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Colorado Congresswoman Lauren Boebert once tweeted, \"I<U+2019>m a Christian. So they may try to drive me to my knees, but that<U+2019>s where I<U+2019>m the strongest.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/boebert-knees-strongest-tweet/",
+          "title": "Rep. Lauren Boebert Tweeted She's 'Strongest' on Her Knees?",
+          "reviewDate": "2023-09-18T12:24:37Z",
+          "textualRating": "Correct Attribution",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "[Name of celebrity] has been summoned for jury duty in [name of town] because he or she supposedly owns property there.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/celebrity-summoned-to-jury-duty-in-your-town/",
+          "title": "Celebrity Summoned to Jury Duty in Your Town!",
+          "reviewDate": "2016-07-29T10:17:01Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Donald Trump said that he believes that the Earth is flat.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/donald-trump-says-the-earth-is-flat/",
+          "title": "Did Donald Trump Say the Earth Is Flat?",
+          "reviewDate": "2016-11-29T16:00:00Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Golf courses have 18 holes because a standard 750-milliliter bottle of Scotch contains 18 shots.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/the-hole-truth-2/",
+          "title": "Why Do Golf Courses Have 18 Holes?",
+          "reviewDate": "2002-11-20T04:00:00Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "During a \"Tonight Show\" appearance, Jimi Hendrix proclaimed Phil Keaggy to be the greatest guitarist of all time.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/phil-keaggy/",
+          "title": "Phil Keaggy Greatest Guitarist?",
+          "reviewDate": "2000-06-02T21:25:48Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The Joe's Crab Shack restaurant chain was criticized after a picture of a man being hanged was discovered on its table decor.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/joes-crab-shack-criticized-displaying-picture-man-hanged/",
+          "title": "Was Joe's Crab Shack Criticized for Displaying a Picture of a Man Being Hanged?",
+          "reviewDate": "2018-03-22T07:52:07Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The Obama Foundation stored classified presidential records in an empty furniture warehouse.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/obama-classified-docs-furniture-warehouse/",
+          "title": "Did Obama Foundation Store Classified Documents at Empty Furniture Warehouse?",
+          "reviewDate": "2022-09-27T07:29:05Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "U.S. Vice President Mike Pence was greeted by a widespread display of LGBT rainbow flags on his visit to Reykjav<U+00ED>k, Iceland, in September 2019.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/pence-rainbow-flags-iceland/",
+          "title": "Was Mike Pence Greeted by a Widespread Display of LGBT Rainbow Flags in Iceland?",
+          "reviewDate": "2019-09-06T07:15:08Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Democrats at Elizabethtown College mirrored the Nazi policy of forcing Jewish people to wear the Star of David in a February 2017 campaign that had students wear \"white privilege\" pins.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/elizabethtown-college-white-privilege/",
+          "title": "Did a College Mirror Nazis by Having Students Wear 'White Privilege' Pins?",
+          "reviewDate": "2018-11-28T09:43:49Z",
+          "textualRating": "Mostly False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In an interview with \"Today,\" Dr. Anthony Fauci said that two masks are better than one when it comes to slowing the spread of COVID-19.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/wearing-two-masks-covid/",
+          "title": "Did Fauci Say Wearing Two Masks Is Better Than One?",
+          "reviewDate": "2021-01-27T05:16:37Z",
+          "textualRating": "Correct Attribution",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Lithium leach fields, such as the one shown in a viral photograph circulating in 2022, pose hazards to the environment and human health.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/photo-lithium-extraction-mines/",
+          "title": "Does Viral Photo Show a 'Toxic' Lithium Extraction Field?",
+          "reviewDate": "2022-08-15T04:28:52Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A lonely boy who was shunned by his church youth group grows up to become Marilyn Manson.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/greener-pastors/",
+          "title": "Did a Youth Group Pastor Shun Marylin Manson?",
+          "reviewDate": "2000-06-30T05:00:00Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "An autopsy revealed that the late \"Black Panther\" star Chadwick Boseman had died from poisoning.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/chadwick-boseman-poisoned/",
+          "title": "No, Chadwick Boseman Wasn't Poisoned",
+          "reviewDate": "2020-09-01T03:34:42Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Actor Keanu Reeves stated that Hollywood elites engage in the ritual abuse of children and the practice of drinking their blood.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/keanu-reeves-blood-drinking/",
+          "title": "Did Keanu Reeves Say Hollywood Elites Use the <U+2018>Blood of Babies<U+2019> to Get High?",
+          "reviewDate": "2017-11-22T02:00:59Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Darden Restaurants, the parent company of Olive Garden, announced the closure of 900 locations in late 2025.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/olive-garden-closing-2025/",
+          "title": "Is Olive Garden closing? No, but here's how false rumor snowballed",
+          "reviewDate": "2025-12-18T16:05:35Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video accurately compares weather reports from Sweden and Iraq.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/weather-report-sweden-iraq/",
+          "title": "FACT CHECK: Is This What Weather Reports in Sweden Look Like?",
+          "reviewDate": "2017-07-17T05:55:02Z",
+          "textualRating": "Mostly False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Photograph shows eleven original staff members of Microsoft in 1978.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/would-you-have-invested/",
+          "title": "Would You Have Invested?",
+          "reviewDate": "2006-06-17T17:00:00Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video shows a motorcyclist evading police by jumping over a train track.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/motorcyclist-jump-train-track/",
+          "title": "Is This a Motorcyclist Evading Police By Jumping Over a Train Track?",
+          "reviewDate": "2019-09-30T08:11:52Z",
+          "textualRating": "Mostly True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows an anti-rape device known as RapeX, a female condom with teeth lining the inside.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/rapex/",
+          "title": "RapeX, the South African Anti-Rape Condom",
+          "reviewDate": "2012-07-27T16:34:50Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shared online authentically depicts the collapse of a movie theater<U+2019>s roof during a screening of <U+201C>Final Destination: Bloodlines<U+201D> in Argentina.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/photo-theater-roof-final-destination/",
+          "title": "Real photo of theater's roof collapse during 'Final Destination' showing?",
+          "reviewDate": "2025-06-02T10:55:37Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "ISIS militants fed a captured man's remains to his distraught mother.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/kurds-and-prey/",
+          "title": "Did ISIS Trick a Mother Into Eating Her Son's Remains?",
+          "reviewDate": "2015-03-02T04:00:00Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A viral video authentically shows former U.S. President Donald Trump waving to \"nobody\" during his visit to the Charlotte Motor Speedway on Memorial Day Weekend 2024.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-waving-at-nobody-nascar-video/",
+          "title": "Video of Trump Waving at 'Nobody' at NASCAR Race?",
+          "reviewDate": "2024-06-14T15:30:44Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video captures an Ethiopian Airlines plane crashing near Addis Ababa in March 2019.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/airliner-crash-video/",
+          "title": "FACT CHECK: Does This Video Capture the Ethiopian Airlines Crash?",
+          "reviewDate": "2014-07-20T05:00:00Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In 2015, then-President Barack Obama accepted a \"sky palace\" jet as a gift from Qatar.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/obama-jet-from-qatar/",
+          "title": "Rumor Obama accepted jet from Qatar in 2015 doesn't fly",
+          "reviewDate": "2025-05-14T16:59:56Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "U.S. Border Patrol agents uncovered thousands of FEMA relief packages left along the southern border by former President Joe Biden's administration to feed migrants.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/border-patrol-fema-biden/",
+          "title": "US Border Patrol didn't uncover FEMA relief packages left by Biden administration to feed migrants",
+          "reviewDate": "2025-05-09T04:00:03Z",
+          "textualRating": "Originated as Satire",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "President Donald Trump changed the constitution to read \"citizens\" instead of \"persons.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/did-trump-alter-the-constitution/",
+          "title": "Did President Trump Alter the United States Constitution?",
+          "reviewDate": "2017-01-31T01:56:22Z",
+          "textualRating": "Mostly False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Photographs shows a man eating a dead baby served at a Taiwan restaurant.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/fetus-feast/",
+          "title": "Are Human Fetuses 'Taiwan's Hottest Dish'?",
+          "reviewDate": "2001-06-18T18:13:46Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows Ryan Zinke posing with a dead elephant.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/ryan-zinke-dead-elephant/",
+          "title": "FACT CHECK: Is This Ryan Zinke Posing with a Dead Elephant?",
+          "reviewDate": "2017-11-20T04:49:08Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "United Airlines will begin supersonic passenger flights.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/united-supersonic-planes/",
+          "title": "Supersonic Travel Is Coming Back at United Airlines",
+          "reviewDate": "2021-06-03T09:11:03Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "As of April 2021, John Travolta had remarried after the death of his wife Kelly Preston.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/john-travolta-new-wife/",
+          "title": "Does John Travolta Have a 'New Wife'?",
+          "reviewDate": "2021-04-08T01:29:17Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A father and son were gravely sickened at an Omaha Ramada resort by a hotel coffee pot was used to cook meth by a previous guest.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/cooking-meth-in-hotel-coffee-pot/",
+          "title": "Were Hotel Guests Sickened by a Coffee Pot Used to Cook Meth?",
+          "reviewDate": "2015-09-08T06:02:54Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In January 2026, screenshots from Google Maps showed the Leviathan, a biblical sea monster, \"waking up\" and moving along the east coast of the United States.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/leviathan-waking-up-maps/",
+          "title": "Posts claim images show Leviathan 'waking up.' We found the real story lurking underneath",
+          "reviewDate": "2026-02-06T04:00:06Z",
+          "textualRating": "Fake",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shared to Reddit in June 2021 showed the original, colorful state of China<U+2019>s terracotta soldiers before environmental conditions rapidly deteriorated residual paint.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/true-colors-terracotta-soldiers/",
+          "title": "%%title%% Does This Pic Show True Colors of Terracotta Soldiers?",
+          "reviewDate": "2021-07-04T03:00:20Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Democratic U.S. Rep. Ted Lieu of California claimed that sex offender Jeffrey Epstein paid for Attorney General Pam Bondi's college and law school.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/ted-lieu-pam-bondis-tuition-epstein/",
+          "title": "Did Ted Lieu claim Epstein paid Pam Bondi's college, law school tuition?",
+          "reviewDate": "2026-03-28T19:00:05Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A screenshot authentically shows a July 24, 2025, X post by White House press secretary Karoline Leavitt saying \"Mary was as young as 12 when she gave birth to Jesus,\" and \"the point being that a when a girl is 'ready' is predicated on arbitrary cultural norms.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/karoline-leavitt-mary-post/",
+          "title": "Disproving rumored Karoline Leavitt post saying Mary was 12 when she gave birth to Jesus",
+          "reviewDate": "2025-07-28T12:50:13Z",
+          "textualRating": "Originated as Satire",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A viral Facebook video shows Prince George of Cambridge reciting the alphabet through Biblical verses.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/prince-george-bible-verses/",
+          "title": "Does a Viral Video Show Prince George Reciting the Alphabet in Bible Verses?",
+          "reviewDate": "2018-02-19T03:46:40Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "It is estimated that there are more trees on Earth than stars in the Milky Way galaxy.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trees-stars-milky-way/",
+          "title": "Are There More Trees on Earth Than Stars in the Milky Way?",
+          "reviewDate": "2016-12-12T11:05:20Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows the living conditions of a group of pigs.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/pig-cage-photo/",
+          "title": "FACT CHECK: Does a Photograph Show Pigs Forced Into Tiny Cages?",
+          "reviewDate": "2016-01-13T02:27:11Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Six police officers were killed in 10 days while working during protests against police violence and racial injustice in the spring of 2020.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/were-6-cops-killed-protests/",
+          "title": "Were 6 Cops Killed in 10 Days at Protests in June 2020?",
+          "reviewDate": "2020-06-05T03:32:40Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In 2013, Donald Trump criticized President Obama for interfering in an NFL team issue.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-obama-nfl-tweet/",
+          "title": "Donald Trump: The President Shouldn't Tell NFL Teams What to Do?",
+          "reviewDate": "2017-09-26T08:34:03Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In comments about the threat of rising sea levels due to global warming, former U.S. President Donald Trump said, \"You'll have more oceanfront property, right?\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-more-oceanfront-property/",
+          "title": "Yes, Trump Said About Rising Sea Levels: 'You'll Have More Oceanfront Property, Right?'",
+          "reviewDate": "2024-08-16T08:44:20Z",
+          "textualRating": "Correct Attribution",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A man who stabbed his pregnant girlfriend <U+201C>won<U+2019>t be charged<U+201D> because of New York<U+2019>s recently enacted Reproductive Health Act.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/murder-new-york-rha/",
+          "title": "Did a Man Escape a Murder Charge Because of New York's Reproductive Health Act?",
+          "reviewDate": "2019-02-15T00:47:11Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "As of April 2024, Prince William has no engagements publicly scheduled for 2024.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/prince-william-zero-engagements-2024/",
+          "title": "Prince William Has No Engagements Scheduled in 2024?",
+          "reviewDate": "2024-04-12T15:59:12Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video authentically shows a person standing in front of a gargantuan giant sequoia tree in a snowy Sequoia National Park.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/giant-sequoia-video/",
+          "title": "Is this video of snowy giant sequoia tree real?",
+          "reviewDate": "2026-04-28T03:00:06Z",
+          "textualRating": "Fake",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "One of singer Janet Jackson's breasts was exposed during the halftime show at Super Bowl XXXVIII.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/janet-jackson-super-bowl-incident/",
+          "title": "Janet Jackson's Super Bowl 'Wardrobe Malfunction'",
+          "reviewDate": "2004-02-01T21:04:02Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Photograph shows a python that ate a drunken man in India.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/python-eats-man/",
+          "title": "Python Eats Man?",
+          "reviewDate": "2013-12-01T16:00:00Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video authentically shows U.S. President Donald Trump appearing to briefly doze off during Washington's Fourth of July fireworks in 2026.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-fall-asleep-fireworks/",
+          "title": "Does video show Trump appearing to doze off during Fourth of July fireworks?",
+          "reviewDate": "2026-07-06T15:11:44Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Lemons have been proved to \"kill cancer cells\" and are \"10,000 times stronger than chemotherapy.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/lemon-cancer-cure/",
+          "title": "Do Lemons Cure Cancer?",
+          "reviewDate": "2011-04-17T21:37:50Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "During the 2020 presidential election campaign, then-Democratic candidate Kamala Harris refused to be vaccinated against COVID-19, and discouraged others from getting the <U+201C>Trump vaccine.<U+201D>",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/kamala-harris-refuse-trump-vaccine/",
+          "title": "Did Kamala Harris Refuse To Be Vaccinated with the 'Trump Vaccine'?",
+          "reviewDate": "2021-08-31T04:42:28Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "ABC, CBS, NBC, MSNBC, NPR, PBS all refused to cover abortionist who kept 2,246 aborted babies.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/news-media-fetuses-found-story/",
+          "title": "Did Mainstream Media 'Refuse' to Cover Abortion Doctor Klopfer?",
+          "reviewDate": "2019-10-03T07:28:41Z",
+          "textualRating": "Mostly False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Protesters In Portland, Oregon, burned American flags and Bibles during anti-racism protests in the summer of 2020.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/portland-protesters-burn-bibles/",
+          "title": "Did Portland Protesters Burn Bibles and American Flags?",
+          "reviewDate": "2020-08-05T07:05:04Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photo authentically shows Chick-fil-A packaging that reads, \"Made with 100% heterosexual chicken.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/chick-fil-a-heterosexual-chicken/",
+          "title": "Chick-fil-A Food Packaging Says, 'Made With 100% Heterosexual Chicken'?",
+          "reviewDate": "2024-06-05T13:32:07Z",
+          "textualRating": "Fake",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video shows a group of Muslim immigrants attacking a Catholic church during mass.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/muslim-migrants-attack-catholic-church-mass-france/",
+          "title": "Did 'Muslim Migrants' Attack a Catholic Church During Mass in France?",
+          "reviewDate": "2018-03-21T03:43:39Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    }
+  ],
+  "nextPageToken": "CLw3"
+}
+

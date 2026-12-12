@@ -1,0 +1,1606 @@
+{
+  "claims": [
+    {
+      "text": "A planned update for Google Maps will change the app to no longer show the fastest routes by default.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/google-maps-update-fastest-route/",
+          "title": "Will Google Maps Stop Showing Fastest Routes by Default?",
+          "reviewDate": "2021-04-22T03:17:53Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Benjamin Franklin once said: \"Beer is proof that God loves us and wants us to be happy.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/ben-franklin-beer-quote/",
+          "title": "Did Ben Franklin Say 'Beer Is Proof that God Loves Us and Wants Us To Be Happy'?",
+          "reviewDate": "2022-04-11T05:20:15Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The government forced KFC to stop using the word 'chicken' in their name because they serve meat derived from mutant animals.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/kfc-mutant-chickens/",
+          "title": "Does KFC Use Mutant Chickens?",
+          "reviewDate": "2000-10-09T05:00:00Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Bill Nye tweeted to ask if a person was \"made of copper, nitrogen, terbium, and silver.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/bill-nye-terbium/",
+          "title": "Did Bill Nye Say We're Made of 'Copper, Nitrogen, Terbium and Silver'?",
+          "reviewDate": "2018-04-17T02:44:22Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "An April 2024 Facebook post authentically announced a third season of the Netflix show <U+201C>Mindhunter.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/mindhunter-season-3/",
+          "title": "'Mindhunter' Season 3 Is Coming This Fall?",
+          "reviewDate": "2024-04-30T04:52:25Z",
+          "textualRating": "Labeled Satire",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Social media personality Mia Khalifa insulted Federal Communications Commission chairman Ajit Pai after he messaged her on Instagram.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/mia-khalifa-fcc-commissioner-dms/",
+          "title": "FACT CHECK: Did Mia Khalifa 'Expose' Ajit Pai After He 'Slid Into Her DMs'?",
+          "reviewDate": "2017-12-18T04:47:57Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "\"Good Morning America\" co-host Michael Strahan announced on the ABC TV show that doctors had diagnosed him with cancer.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/michael-strahan-cancer-announcement/",
+          "title": "Michael Strahan cancer announcement rumor is false",
+          "reviewDate": "2025-10-23T15:20:00Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows Norwegian police officers in their skintight Summer uniforms.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/norwegian-police-officers/",
+          "title": "FACT CHECK: Is This What Police Uniforms in Norway Look Like?",
+          "reviewDate": "2017-07-03T03:04:25Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In January 2026, U.S. President Donald Trump said, \"Sometimes you need a dictator.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-sometimes-you-need-a-dictator/",
+          "title": "Yes, Trump said, 'Sometimes you need a dictator'",
+          "reviewDate": "2026-01-21T16:39:37Z",
+          "textualRating": "Correct Attribution",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Account describes a cab driver taking an elderly woman to a hospice on the last ride of her life.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/the-taxi-ride/",
+          "title": "The Cab Ride",
+          "reviewDate": "2012-05-04T05:00:00Z",
+          "textualRating": "Legend",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph authentically shows human acrobats creating a towering structure with their bodies to represent the Olympic torch during the 1980 opening ceremonies of the games in Moscow.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/human-torch-1980-moscow-olympics/",
+          "title": "'Human Torch' Displayed at 1980 Moscow Olympics?",
+          "reviewDate": "2024-06-16T16:00:04Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Image shows a 3D model accurately depicting what Joseph, husband of Mary, the mother of Jesus Christ, looked like.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/3d-model-joseph-husband-mary/",
+          "title": "No, This Is Not a 3D Recreation of Joseph, Husband of Mary",
+          "reviewDate": "2022-11-02T08:41:42Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Donald Trump<U+2019>s Kentucky and Oklahoma 2016 campaign chairs are in jail for child sex trafficking.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-2016-chairs-trafficking/",
+          "title": "Are Two Trump 2016 Campaign Chairs in Jail for Sex Trafficking?",
+          "reviewDate": "2019-07-10T06:28:44Z",
+          "textualRating": "Mostly True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A discount store chain threatened to bar a family from shopping at one of their stores due to the husband's pranking.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/shopping-spree/",
+          "title": "Did Walmart Ban a Family Over Husband's Pranking?",
+          "reviewDate": "2006-07-01T11:56:34Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "An image serves as photographic proof that Hillary Clinton is incontinent.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/photograph-incontinent-hillary-clinton/",
+          "title": "Photograph of 'Incontinent' Hillary Clinton",
+          "reviewDate": "2016-06-07T05:01:06Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "As of late 2022, an aide of former U.S. President Donald Trump followed him around his Mar-a-Lago golf course to show him positive press coverage about him.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-golf-course-positive-press/",
+          "title": "Does Aide Follow Trump Around Golf Course Sharing Positive Press About Him?",
+          "reviewDate": "2022-12-20T14:23:25Z",
+          "textualRating": "Research In Progress",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph circulating on social media in June 2025 showed dozens of missiles raining down simultaneously on Tel Aviv.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/ai-photo-missiles-tel-aviv/",
+          "title": "Dissecting alleged photo showing missiles raining down on Tel Aviv",
+          "reviewDate": "2025-06-19T18:30:03Z",
+          "textualRating": "Fake",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "WalMart has authorized U.S. law enforcement to enter its stores and arrest any illegal immigrants found within.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/walmart-immigration-raids/",
+          "title": "Walmart Immigration Raids",
+          "reviewDate": "2010-03-10T16:00:00Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "President Trump announced a \"stimulus bonus of $612\" for every \"deserving\" American adult and child.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/612-credit-for-deserving-americans/",
+          "title": "FACT CHECK: President Trump Announced a $612 Credit for 'Deserving Americans'",
+          "reviewDate": "2017-02-15T00:13:25Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The city of Seattle does not hose down sidewalks to remove human waste because the practice would be 'racially insensitive.'",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/seattle-clean-sidewalks/",
+          "title": "No, Seattle Doesn't Refuse to Hose Human Poop from Sidewalks",
+          "reviewDate": "2019-06-24T10:47:37Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A rare gem known as hyalite opal glows green when exposed to UV light due to natural traces of uranium.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/hyalite-opal-glow-green/",
+          "title": "Does Hyalite Opal Glow Green When Exposed to UV Light?",
+          "reviewDate": "2021-05-11T07:34:33Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Pamela Anderson passed away in March 2018.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/pamela-anderson-death-hoax/",
+          "title": "Pamela Anderson Death Hoax",
+          "reviewDate": "2018-03-16T02:39:19Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "An illustration from a withdrawn Yellow Pages ad reveals a risqu<U+00E9> image when a portion of it is viewed upside-down.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/i-am-curious-yellow-pages/",
+          "title": "Does an Old Yellow Pages Ad Contain This X-Rated Optical Illusion?",
+          "reviewDate": "2006-01-06T19:22:16Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shared on social media in mid-2019 shows a \"skinhead\" police officer with a \"right-wing militia\" tattoo.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/skinhead-cop-tattoo-jewish/",
+          "title": "Does This Show a 'Skinhead Cop' Arresting a Jewish Protester?",
+          "reviewDate": "2019-07-05T08:44:31Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph of U. S. President Donald Trump and first lady Melania Trump shows them with a baby who was orphaned by the August 2019 El Paso, Texas, mass shooting.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/orphan-thumbs-up/",
+          "title": "Did Trump Pose 'Thumbs-Up' With Orphaned El Paso Massacre Baby?",
+          "reviewDate": "2019-08-09T07:34:20Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows three women being punished after they were found guilty of witchcraft in China in 1922.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/women-witchcraft-china/",
+          "title": "FACT CHECK: Were These Women Found Guilty of Witchcraft in Early 20th Century China?",
+          "reviewDate": "2017-05-24T05:02:28Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "U.S. President Donald Trump pardoned former nursing home owner Joseph Schwartz, who was convicted of a $39 million fraud scheme.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-pardon-joseph-schwartz/",
+          "title": "Did Trump pardon Joseph Schwartz, convicted fraudster who formerly owned nursing homes?",
+          "reviewDate": "2026-04-07T06:00:07Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "An email message claims to be a subscription renewal receipt or invoice from McAfee, but wasn't sent by the company.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/mcafee-scam-email-invoice-malware-phishing/",
+          "title": "McAfee Invoice Scam Email Poses as Subscription Renewal Receipt",
+          "reviewDate": "2023-03-14T16:22:34Z",
+          "textualRating": "Scam",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Actor Keanu Reeves once said, <U+201C>Pain changes shape, but it never disappears.<U+201D>",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/keanu-reeves-pain-changes-shape-quote/",
+          "title": "Debunking the Claim Keanu Reeves Said 'Pain Changes Shape, But It Never Disappears'",
+          "reviewDate": "2024-12-27T04:00:03Z",
+          "textualRating": "Incorrect Attribution",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A New Zealand farmer was arrested for selling sheep for use as sex slaves by members of the Islamic State.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/new-zealand-farmer-arrested-selling-sheep/",
+          "title": "Was a New Zealand Farmer Arrested for Selling Sheep as Sex Slaves to the Islamic State?",
+          "reviewDate": "2018-05-29T09:30:44Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video shows golfer Tiger Woods celebrating victory long before his 19-foot putt goes in.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/was-tiger-woods-walk-off-putt-real/",
+          "title": "Was Tiger Woods' Walk-Off Putt Real?",
+          "reviewDate": "2021-06-02T01:13:14Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The founder of Costco told a CEO who wanted to raise the prices on Costco's hot dogs: \"If you raise the effing hot dog, I will kill you. Figure it out.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/costco-founder-kill-hotdogs/",
+          "title": "Did Costco Founder Say 'I Will Kill You' to CEO Who Wanted To Raise Hot Dog Prices?",
+          "reviewDate": "2021-03-28T05:24:09Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Babies born in-flight are given free air travel by the airline for the rest of their lives.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/baby-carriage/",
+          "title": "FACT CHECK: Babies Born In-Flight Get Free Air Travel for Life?",
+          "reviewDate": "2000-03-06T16:00:00Z",
+          "textualRating": "Mostly False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A Nostradamus prophecy foretold the Space Shuttle Columbia disaster.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/columbia-disaster/",
+          "title": "Did a Nostradamus Prophecy Foretell a Space Shuttle Disaster in 2003?",
+          "reviewDate": "2003-02-01T14:53:12Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A map accurately shows the most common search terms by state (including \"Kevin James\" and \"Goth Hospital\") on the pornography website Pornhub.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/kevin-james-sexy/",
+          "title": "Does Tennessee Find Kevin James Sexy?",
+          "reviewDate": "2021-10-14T01:00:00Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In April 2021, a police officer in Austria was sentenced to 10 months in prison for posting a photograph of a meal closely associated with Adolf Hitler.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/hitler-meal-police-officer/",
+          "title": "Was an Austrian Police Officer Sentenced to Prison for Posting a Photo of Hitler's Favorite Meal?",
+          "reviewDate": "2021-04-14T01:51:56Z",
+          "textualRating": "Mostly True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video shows dozens of Muslims being tortured in Burma.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/muslim-torture-burma-malaysia-grup-gerak-khas/",
+          "title": "FACT CHECK: Video: Dozens of Muslims Tortured in Burma?",
+          "reviewDate": "2017-04-05T08:05:51Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A comic strip published in 1957 encouraged face masks to prevent a \"China virus.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/comic-china-virus-1957/",
+          "title": "Did This Comic Strip Reference 'China Virus' in 1957?",
+          "reviewDate": "2021-11-22T02:35:00Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Rev. Charles Stanley, an Atlanta pastor, endorsed CBD and keto oil and gummies.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/charles-stanley-cbd-gummies/",
+          "title": "Atlanta Pastor Charles Stanley Did Not Endorse CBD Gummies",
+          "reviewDate": "2022-07-22T03:35:28Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Donald Trump's Christmas ornaments were all made in China.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/donald-trump-themed-ornaments-made-in-china/",
+          "title": "Donald Trump-Themed Ornaments Made in China",
+          "reviewDate": "2016-11-26T12:11:47Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The CEO of Pfizer, Albert Bourla, was arrested for fraud in November 2021.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/pfizer-albert-bourla-arrested/",
+          "title": "Pfizer CEO Albert Bourla Was Not Arrested",
+          "reviewDate": "2021-11-05T06:11:00Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video shows Dutch politician Tunahan Kuzu putting a grilled cheese in his pocket before an interview.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/cheese-phone-pocket/",
+          "title": "Did This Dutch Politician Put a Grilled Cheese Sandwich in His Pocket Before an Interview?",
+          "reviewDate": "2017-03-18T04:05:32Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "During the COVID-19 pandemic, Dr. Mehmet Oz, the television presenter and heart surgeon, said the deaths of 2%-3% more children would be worth it to reopen schools.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/dr-oz-covid-children-dying/",
+          "title": "Dr. Oz Said Reopening Schools During Pandemic Would Be Worth 2%-3% More Kids Dying?",
+          "reviewDate": "2024-11-23T06:00:03Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "An FBI field agent quietly warned a Missouri sheriff's department that a propane bomb attack is expected around Christmas.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/missouri-propane-tank-bomb-warning/",
+          "title": "Missouri Propane Tank Bomb Terror Warning",
+          "reviewDate": "2015-12-16T02:19:06Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A page on Hillary Clinton's campaign web site about campus sexual assault was edited to remove wording about a victim's \"right to be believed.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/hillary-clinton-right-to-be-believed/",
+          "title": "Hillary Clinton Sexual Assault Page Edited to Remove 'Right to be Believed'?",
+          "reviewDate": "2016-08-16T04:25:23Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In December 2025, basketball legend Michael Jordan announced he was walking away from the Democratic Party, saying he \"just can't do it anymore.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/michael-jordan-leave-democrats/",
+          "title": "Did Michael Jordan say he's leaving the Democratic Party? Here's the truth",
+          "reviewDate": "2025-12-05T15:50:21Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows a lightning bolt resembling the \"circle game\" hand gesture.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/lightning-bolt-circle-game/",
+          "title": "Is This a Lightning Bolt Resembling the 'Circle Game' Gesture?",
+          "reviewDate": "2019-07-24T05:31:46Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Several U.S. Postal Service mailboxes were removed in Oregon in August 2020.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/usps-mailboxes-removed-oregon/",
+          "title": "Were USPS Mailboxes Removed in Oregon?",
+          "reviewDate": "2020-08-14T05:27:12Z",
+          "textualRating": "Mostly True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph authentically depicts the trajectory of a bullet fired at former U.S. President Donald Trump.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/picture-trump-bullet/",
+          "title": "Pic Shows Bullet Flying Past Trump?",
+          "reviewDate": "2024-07-17T14:14:37Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A pair of photographs shows a severely dehydrated homeless veteran on the streets of Los Angeles.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/homeless-veteran-dying-bush/",
+          "title": "Do These Photographs Show a Homeless Veteran Dying Under a Bush?",
+          "reviewDate": "2018-09-26T04:37:30Z",
+          "textualRating": "Mostly True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "As of September 2018, Coca-Cola was in talks with Aurora Cannabis over the production of cannabis-infused beverages.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/coca-cola-cannabis/",
+          "title": "Has Coca-Cola Entered Negotiations to Produce Cannabis-Infused Beverages?",
+          "reviewDate": "2018-09-18T03:59:42Z",
+          "textualRating": "Unproven (retired)",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "\"Jeopardy!\" host Ken Jennings posted to social media, \"The 'prosecute the former regime at every level' candidate has my vote in 2028.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/jeopardy-ken-jennings-trump-regime-post/",
+          "title": "'Jeopardy!' host Ken Jennings said he'd vote for 2028 candidate who would prosecute Trump 'regime'",
+          "reviewDate": "2026-01-09T15:10:48Z",
+          "textualRating": "Correct Attribution",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A viral video shows a woman carrying a lion down the street.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/woman-lion-street/",
+          "title": "Did a Woman Carry a Lion Down the Street?",
+          "reviewDate": "2022-01-03T05:49:00Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The Obamas had their dog, Bo, flown on his own airplane to join them on vacation.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/obama-dog-airplane/",
+          "title": "FACT CHECK: Did the Obamas' Dog Fly on Its Own Plane?",
+          "reviewDate": "2010-07-18T12:01:06Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video authentically shows a World War II veteran named Henry Whitaker singing for his fallen friend Thomas on \"America's Got Talent.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/video-wwii-vet-americas-got-talent/",
+          "title": "Authentic video of WWII vet Henry Whitaker singing on 'America's Got Talent'?",
+          "reviewDate": "2025-05-19T14:01:20Z",
+          "textualRating": "Fake",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph captures a cheerleader suffering an unfortunate bout of diarrhea in mid-air as her horrified teammates watch.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/cheerleader-accident/",
+          "title": "Cheerleader Poops at Football Game?",
+          "reviewDate": "2014-10-06T10:11:24Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Alexander Soros said he made the ultimate decision to pick U.S. Sen. Kamala Harris, D-Calif., as 2020 Democratic presidential candidate Joe Biden's running mate.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/soros-harris-vice-president/",
+          "title": "Did Soros Decide That Harris Should be Biden's Vice President?",
+          "reviewDate": "2020-09-03T03:07:04Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "U.S. President Joe Biden tried to sit in an \"invisible chair\" at the 80th anniversary of D-Day in Normandy, France.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/biden-invisible-chair-dday/",
+          "title": "False Rumor Says Biden Tried to Sit in 'Invisible Chair' at 80th D-Day Anniversary in Normandy",
+          "reviewDate": "2024-06-06T13:42:44Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "U.S. Sen. Bernie Sanders called businessman Robert F. Smith an \"evil billionaire\" and criticized him for donating money to graduating college students, rather than the federal government.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/bernie-sanders-evil-billionaire/",
+          "title": "Did Bernie Sanders Say an 'Evil Billionaire' Should Donate Funds to Govt., Not Students?",
+          "reviewDate": "2019-05-23T03:04:16Z",
+          "textualRating": "Labeled Satire",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Hillary Clinton blamed racism for the death of a gorilla in a Cincinnati zoo.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/hillary-clinton-blames-racism-for-cincinnati-gorillas-death/",
+          "title": "Hillary Clinton Blames Racism for Cincinnati Gorilla's Death",
+          "reviewDate": "2016-06-03T02:27:27Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A kitten died after ingesting a chemical sprayed on a Home Depot Christmas tree.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/kitten-dies-due-home-depot-christmas-tree/",
+          "title": "FACT CHECK: Kitten Dies Due to Home Depot Christmas Tree?",
+          "reviewDate": "2014-12-10T16:00:00Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video shows BioNTech CEO Ugur Sahin refusing to take the COVID-19 vaccine.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/ceo-biontech-refuse-vaccine/",
+          "title": "Does Video Show CEO of BioNTech Refusing To Take COVID-19 Vaccine?",
+          "reviewDate": "2021-12-07T05:42:00Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Rihanna criticized the social platform Snapchat, which caused its stocks to plunge.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/rihanna-snapchat-stock-drop/",
+          "title": "Did Rihanna's Criticism Cause Snapchat Stock to Drop By $10 Billion?",
+          "reviewDate": "2021-06-25T09:04:25Z",
+          "textualRating": "Outdated",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Canada has legalized heroin for general use.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/canada-legalizes-heroin/",
+          "title": "Canada Legalizes Heroin?",
+          "reviewDate": "2016-09-15T01:37:25Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A web site allows criminals to look up the personal information of police officers.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/sensitive-personal-information-police-officers/",
+          "title": "Does FamilyTreeNow Display Sensitive Personal Information?",
+          "reviewDate": "2017-01-10T06:38:04Z",
+          "textualRating": "Mostly True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A high school student pretended to be transgender so that he could take showers in the girls' locker room during gym class.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/student-suspended-pretending-transgender-locker-room/",
+          "title": "FACT CHECK: Was a Student Suspended for Pretending to be Transgender to Use the Girls' Locker Room?",
+          "reviewDate": "2018-02-23T03:59:21Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Alan Rickman stated he envisioned sitting in a rocking chair at 80, reading 'Harry Potter' books to his grandchildren.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/alan-rickman-potter-meme/",
+          "title": "Alan Rickman Rocking Chair Meme",
+          "reviewDate": "2016-01-14T03:54:08Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Sasha Obama was expelled from school after she went on a racist anti-white rant.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/sasha-obama-school-rant/",
+          "title": "Was Sasha Obama Expelled from School After Going on an Anti-White Rant?",
+          "reviewDate": "2018-09-06T02:33:10Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In a weekly email newsletter to his constituents, Rep. Paul Goser, R-Ariz., promoted a Holocaust-denying website that has published pieces sympathetic to Adolf Hitler.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/gosar-veterans-today/",
+          "title": "Did Rep. Paul Gosar Promote Holocaust-Denying Website in Email to Constituents?",
+          "reviewDate": "2023-04-17T15:30:52Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Nike didn't sign Steph Curry because the NBA star insisted on putting a Bible verse on his sneakers.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/steph-curry-nike-bible/",
+          "title": "Steph Curry Was Supposedly Spurned by Nike Over Bible Verses",
+          "reviewDate": "2016-02-29T05:34:40Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A woman shot and killed her boyfriend after an April Fool's Day marriage proposal prank.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/boyfriend-murdered-after-april-fools-prank-proposal/",
+          "title": "Boyfriend Murdered After April Fool's Prank Proposal?",
+          "reviewDate": "2016-04-04T05:20:03Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "On Jan. 20, 2021, millions of people will gather for the \"Million Militia March\" in Washington, D.C., hoping to prevent U.S. President-elect Joe Biden<U+2019>s inauguration, and to protect the capital and national monuments against <U+201C>proven-violent Leftist insurgents.<U+201D>",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/militia-bidens-inauguration/",
+          "title": "Will 'Million Militia March' Try To Stop Biden's Inauguration?",
+          "reviewDate": "2020-12-23T00:23:26Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "U.S. President Donald Trump suggested truckers who use diesel should switch to gasoline to cut fuel costs.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-truckers-switch-gasoline/",
+          "title": "Did Trump say truckers should switch to gasoline to cut fuel costs?",
+          "reviewDate": "2026-03-18T13:18:43Z",
+          "textualRating": "Labeled Satire",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Originally conceived for the 1936 Berlin Olympics, the torch relay ceremony was used as a propaganda tool for the Nazi regime.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/olympics-torch-relay-nazi/",
+          "title": "Was the Olympics Torch Relay a Tool of Nazi Propaganda?",
+          "reviewDate": "2021-07-23T06:43:32Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Elsa will have a female love interest in the sequel to \"Frozen.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/female-love-interest-frozen/",
+          "title": "Elsa to Have Female Love Interest in 'Frozen' Sequel",
+          "reviewDate": "2016-05-05T02:07:58Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video shows the launch of China's \"artificial sun.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/did-china-launch-an-artificial-sun/",
+          "title": "Does Video Show China Launching an Artificial Sun?",
+          "reviewDate": "2022-01-10T03:40:00Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video genuinely shows an Iranian father who <U+201C>promised his daughter he will dance at her wedding [and is now] dancing at her grave<U+201D> in grief, after she was <U+201C>killed by Iranian regime in the protests against killing people for forced hijab.<U+201D>",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/man-dancing-daughters-funeral-iran/",
+          "title": "No, This Video Doesn't Show Iranian Father Dancing at His Daughter's Funeral",
+          "reviewDate": "2022-09-30T05:25:19Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "An Atlanta Motel 6 outlet turned away a U.S. Army soldier because he was underage.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/motel6-soldier-underage/",
+          "title": "Did Motel 6 Turn Away a Soldier Because He Was Underage?",
+          "reviewDate": "2014-03-31T09:47:34Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "David Hogg stated that he believes that the enforced use of clear backpacks in school constitutes a violation of students' First Amendment rights, but he favors the abolition of the Second Amendment.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/david-hogg-clear-backpack-rights/",
+          "title": "Did David Hogg Offer Contrasting Stances on the First and Second Amendments?",
+          "reviewDate": "2018-03-27T04:54:13Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Walt Disney World announced in March 2024 it will begin charging park guests $2 to throw out garbage in trash cans.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/disney-world-charging-trash/",
+          "title": "Walt Disney World Will Begin Charging Park Guests $2 to Use Trash Cans?",
+          "reviewDate": "2024-03-19T12:23:41Z",
+          "textualRating": "Labeled Satire",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Robert F. Kennedy Jr. won a Supreme Court case against mandatory vaccination.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/rfk-jr-supreme-court/",
+          "title": "Did RFK Jr. Win a Supreme Court Case Against Mandatory Vaccination?",
+          "reviewDate": "2021-04-12T07:15:48Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Stouffer's is making macaroni-and-cheese lasagna.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/stouffers-lasagnamac/",
+          "title": "Is Stouffer's Making Mac-and-Cheese Lasagna?",
+          "reviewDate": "2021-04-22T07:23:20Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Actor James Woods said he observed and reported four suspicious men possibly making a hijacking trial run on an airline flight before the 9/11 attacks.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/out-of-the-woods-2/",
+          "title": "James Woods Saw the 9/11 Terrorists?",
+          "reviewDate": "2001-10-10T17:00:00Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "JetBlue is offering free flights to Orlando for family members and partners of the victims of the Pulse Nightclub shooting.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/jetblue-offering-free-flights-to-orlando-for-victims-families/",
+          "title": "JetBlue Offering Free Flights to Pulse Nightclub Victims' Families",
+          "reviewDate": "2016-06-13T05:12:57Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A screenshot authentically shows a post by Democratic congressional candidate Darializa Avila Chevalier that read, \"I forgot to get napkins so I just wiped my hand on the American flag behind me.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/chevalier-american-flag-tweet/",
+          "title": "Darializa Avila Chevalier once tweeted that she wiped her hands on American flag",
+          "reviewDate": "2026-06-26T08:00:08Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A pair of images authentically shows the same species of anglerfish, one of which is small enough to fit in the palm of a hand.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/anglerfish-black-seadevil-photo/",
+          "title": "Real palm-sized anglerfish shown in this photo?",
+          "reviewDate": "2025-10-13T03:00:04Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The high-dose Fluzone vaccine caused the deaths of 23 senior citizens during a clinical trial.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/23-seniors-die-from-flu-shot/",
+          "title": "Did 23 Seniors Die After Receiving a Flu Shot Sold by Pharmacies?",
+          "reviewDate": "2019-11-01T08:25:04Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "House Speaker Nancy Pelosi's winery and other assets seized after an IRS audit.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/nancy-pelosi-irs-satire/",
+          "title": "Were Nancy Pelosi's Winery and Other Assets Seized After IRS Audit?",
+          "reviewDate": "2021-04-08T04:40:20Z",
+          "textualRating": "Labeled Satire",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "After surviving a trip down Niagara Falls in a barrel, Bobby Leach died after slipping on an orange peel.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/bobby-leach-niagara-falls-orange-peel/",
+          "title": "Did Bobby Leach Survive Niagara Falls, Only To Die After Slipping on Orange Peel?",
+          "reviewDate": "2021-10-02T01:00:00Z",
+          "textualRating": "Mostly True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph of a fatal motorcycle crash shows either an angel or the victim's ghost.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/fatal-crash-spirit-photograph/",
+          "title": "'Chilling' Photograph of Fatal Crash Shows Spirit Leaving Victim's Body",
+          "reviewDate": "2016-07-14T06:51:20Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Maroon 5 donated their entire 2019 Super Bowl halftime show performance earnings to charity.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/maroon-5-super-bowl/",
+          "title": "Did Maroon 5 Donate Their Super Bowl Halftime Show Earnings to Charity?",
+          "reviewDate": "2019-02-05T10:13:12Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In the 1950s, at least 50,000 lobotomies were performed in the United States by hammering an ice pick into patients' brains through their eye sockets.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/lobotomies-performed-with-ice-picks/",
+          "title": "Were Lobotomies Performed with Ice Picks in the 1950s?",
+          "reviewDate": "2023-01-21T09:00:01Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "President Obama ordered flags be flown at half-staff to mark the death of singer Whitney Houston, but he did not extend that honor to former first lady Nancy Reagan.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/obama-flags-houston-reagan/",
+          "title": "Obama Lowered Flags for Whitney Houston But Not Nancy Reagan",
+          "reviewDate": "2016-03-09T03:32:08Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Residents of a French village that hosted a ceremony for the 82nd anniversary of the D-Day landings said U.S. Secretary of Defense Pete Hegseth wasn't welcome to attend.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/hegseth-d-day-ceremony/",
+          "title": "Did residents of French village ask Hegseth to skip D-Day ceremony?",
+          "reviewDate": "2026-06-08T12:42:38Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video game set to be released in June 2018 allowed players to assume the role of a school shooter.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/school-shooter-video-game/",
+          "title": "Does a Video Game Allow Players to Assume the Role of a School Shooter?",
+          "reviewDate": "2018-05-29T08:22:43Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "California has passed a law allowing undocumented residents to vote.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/california-motor-voter-act/",
+          "title": "FACT CHECK: Did California Pass a Law Allowing Undocumented Immigrants to Vote in Federal Elections?",
+          "reviewDate": "2016-02-22T04:30:21Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Israel fired a tactical nuclear weapon at an Iranian base in Syria in late April 2018.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/israel-nuclear-bomb-syria/",
+          "title": "Did Israel Drop a Tactical Nuclear Bomb on Syria?",
+          "reviewDate": "2018-05-01T01:37:20Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video posted to X authentically shows thousands of U.S. Marines deboarding an Omni Air International airplane marked \"N828AX\" in Israel in October 2023.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/video-marines-israel-2023/",
+          "title": "Video Does Not Show Thousands of US Marines Deboarding Plane in Israel in October 2023",
+          "reviewDate": "2023-10-27T16:02:52Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "HB 196, proposed by Texas state Rep. Terry Meza, would repeal a legal principle known as the castle doctrine.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/house-bill-196-castle-doctrine/",
+          "title": "Does Texas HB 196 'Repeal' The Castle Doctrine?",
+          "reviewDate": "2020-12-10T04:35:56Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows former U.S. President Barack Obama and first lady Michelle Obama marching with protesters in June 2020.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/president-obama-marching/",
+          "title": "Is This the Obamas Marching with Protesters in 2020?",
+          "reviewDate": "2020-06-05T03:03:37Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    }
+  ],
+  "nextPageToken": "CKwb"
+}
+

@@ -1,0 +1,1617 @@
+{
+  "claims": [
+    {
+      "text": "On April 30, 2023, The Guardian news outlet published a story by writer Barbara Speed with the headline, <U+201C>Fisting is the new oral sex.<U+201D>",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/guardian-story-fisting-oral-sex/",
+          "title": "Is This a Real Guardian Story Titled 'Fisting Is the New Oral Sex'?",
+          "reviewDate": "2023-05-01T13:13:34Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A \"Stanford/NIH\" study concluded that face masks worn to prevent COVID-19 transmission do not work.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/stanford-nih-mask-study/",
+          "title": "Did a 'Stanford/NIH' Study Conclude Masks Don't Work?",
+          "reviewDate": "2021-04-20T10:47:03Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph authentically shows an \"underwater waterfall\" in Mauritius.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/underwater-waterfall-mauritius/",
+          "title": "Is This a Picture of an 'Underwater Waterfall' in Mauritius?",
+          "reviewDate": "2023-05-11T16:22:37Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A \"female physician in Munich\" penned an alarming warning letter about refugees.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/female-physician-munich/",
+          "title": "Face the Munich",
+          "reviewDate": "2015-10-19T04:36:36Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Twerking removes stagnant blood and fibroid cysts from the uterus, enables creativity by increasing circulation to the sacral chakra, and helps with self-esteem.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/twerking-health-benefits-women/",
+          "title": "Twerking Has Multiple Key Health Benefits for Women?",
+          "reviewDate": "2024-07-24T04:00:04Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In the 1990 film \"Home Alone,\" the character Kevin McCallister watches a black-and-white gangster movie that isn't real.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/home-alone-fake-movie/",
+          "title": "Kevin McCallister Watches a Fake Gangster Movie in 'Home Alone'",
+          "reviewDate": "2023-12-25T06:00:01Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The state of Georgia banned the Queen song \"Bohemian Rhapsody\" because of \"Islamic\" lyrics.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/bohemian-rhapsody-satire/",
+          "title": "Was 'Bohemian Rhapsody' Banned in Georgia Due to 'Islamic' Lyrics?",
+          "reviewDate": "2022-01-22T02:00:00Z",
+          "textualRating": "Labeled Satire",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The Mississippi River is \"going dry\" as it drains into a fault line.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/mississippi-river-going-dry/",
+          "title": "Is the Mississippi River Going Dry?",
+          "reviewDate": "2017-10-14T01:57:36Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Facebook posts say Walmart is giving away free LG and Samsung televisions.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/walmart-lg-samsung-tvs/",
+          "title": "Walmart Facebook Scam Promises Free LG and Samsung TVs",
+          "reviewDate": "2022-05-19T09:10:07Z",
+          "textualRating": "Scam",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "An aerial view shows 1.5 million people participating in a \"freedom convoy\" in Australia.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/aussie-freedom-convoy/",
+          "title": "Are These Aerial Photos of Australia's Freedom Convoy?",
+          "reviewDate": "2022-03-01T00:12:50Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The World Economic Forum organization has its own dedicated police force or paramilitary.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/world-economic-forum-police-force/",
+          "title": "Does the World Economic Forum Have Its Own Police Force?",
+          "reviewDate": "2022-05-31T07:50:20Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "As of spring 2021, Ben Affleck and Jennifer Lopez were in a romantic relationship again.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/ben-affleck-jennifer-lopez/",
+          "title": "Are Ben Affleck and Jennifer Lopez Back Together?",
+          "reviewDate": "2021-05-12T01:34:05Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In May 2026, YouTube videos accurately reported that Canadian Prime Minister Mark Carney had mocked U.S. President Donald Trump during a G7 news conference.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-mark-carney-g7/",
+          "title": "Did Mark Carney mock Trump at G7 summit in Italy?",
+          "reviewDate": "2026-05-14T06:03:02Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "An image authentically shows musician Kid Rock addressing officials and service members in the Pentagon's press briefing room about the Strait of Hormuz.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/kid-rock-address-pentagon/",
+          "title": "Did Kid Rock address Pentagon about Strait of Hormuz? Photo is miscaptioned",
+          "reviewDate": "2026-04-28T15:20:43Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows an aerial view of an airplane abandoned in a forest.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/aerial-view-abandoned-plane/",
+          "title": "Is This an Aerial View of an Airplane Abandoned in a Forest?",
+          "reviewDate": "2018-08-22T08:19:56Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The Obama administration left behind no playbook for dealing with pandemics for the next administration.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/obama-pandemic-playbook/",
+          "title": "Did the Obama Administration Fail to Prepare a Pandemic 'Game Plan'?",
+          "reviewDate": "2020-05-13T01:49:44Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Female lawmakers unveiled a bill prohibiting the disposal of \"unused semen.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/unused-semen-bill/",
+          "title": "Did Female Lawmakers Unveil a Bill Governing 'Unused Semen'?",
+          "reviewDate": "2017-01-24T23:20:28Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "\"Anne Marie Scott\", daughter of U.S. Senator \"James Montgomery\", was charged with a series of murders.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/senator-daughter-serial-killer/",
+          "title": "FACT CHECK: Female Serial Killer is the Daughter of a United States Senator?",
+          "reviewDate": "2017-09-14T09:35:29Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A Polymarket bettor accurately wagered U.S. President Donald Trump would praise Allah on Easter 2026.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-praise-allah-polymarket-bet/",
+          "title": "Did Polymarket user bet Trump would praise Allah on Easter?",
+          "reviewDate": "2026-04-08T15:12:55Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video authentically shows CNN's David Chalian referring to former U.S. first lady Michelle Obama as \"Big Mike.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/cnn-video-big-mike/",
+          "title": "No, Video Does Not Show CNN's David Chalian Referring to Michelle Obama as 'Big Mike'",
+          "reviewDate": "2024-07-02T08:28:52Z",
+          "textualRating": "Fake",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows U.S. Rep. Alexandria Ocasio-Cortez being held up in the air.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/ocasio-cortez-fake-photo/",
+          "title": "Is This a Photo of Alexandria Ocasio-Cortez Being Held in the Air?",
+          "reviewDate": "2019-02-19T09:26:17Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Pepsi admitted that Aquafina is just tap water.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/pepsi-say-aquafina-tap-water/",
+          "title": "Did Pepsi Admit Aquafina Is Just Tap Water?",
+          "reviewDate": "2019-09-13T05:30:10Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Stacey Dash was hired by Donald Trump for his \"Negro Outreach Program.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/stacey-dash-donald-trump-outreach/",
+          "title": "Donald Trump Hires 'Clueless' Star for Outreach Program",
+          "reviewDate": "2016-07-13T09:22:53Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "President Obama was arrested in Japan in connection with the seizure of massive amounts of cocaine on his yacht.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/obama-arrested-in-japan/",
+          "title": "FACT CHECK: Was Barack Obama Arrested in a Japanese Drug Bust?",
+          "reviewDate": "2017-04-07T06:27:07Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Lack of affordable healthcare accounts for a greater number of deaths per year than do terrorist attacks and illegal immigration combined.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/healthcare-deaths-terrorism-illegal-immigration/",
+          "title": "Does Lack of Affordable Healthcare Kill More People in America Than Terrorism and Illegal Immigration?",
+          "reviewDate": "2019-01-08T12:17:25Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "President Jimmy Carter banned Iranian nationals from entering the U.S. in a manner similar to Donald Trump's proposal to ban the entry of Muslims.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/jimmy-carter-banned-iranian-immigrants/",
+          "title": "Jimmy Carter Banned Iranian Immigrants",
+          "reviewDate": "2015-12-09T04:27:58Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "President Obama plans to remove the Statue of Liberty because it is offensive to Muslims.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/obama-to-remove-statue-of-liberty-because-it-offends-muslims/",
+          "title": "Obama to Remove Statue of Liberty Because It Offends Muslims",
+          "reviewDate": "2016-07-06T04:32:04Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Donald Trump supporters were photographed wearing Nazi-style armbands.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-armbands/",
+          "title": "Donald Trump Supporters Seen Wearing Nazi-Style Armbands",
+          "reviewDate": "2016-03-15T01:20:21Z",
+          "textualRating": "Mostly False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A screenshot authentically shows a Truth Social post from U.S. President Donald Trump calling on Florida Gov. Ron DeSantis to pardon professional golfer Tiger Woods following his March 27, 2026, arrest for driving under the influence in Florida.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-tiger-woods-desantis/",
+          "title": "Did Trump ask DeSantis to pardon Tiger Woods?",
+          "reviewDate": "2026-03-30T10:38:41Z",
+          "textualRating": "Fake",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Rush Limbaugh was a smoker.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/did-rush-limbaugh-smoke/",
+          "title": "Did Rush Limbaugh Smoke?",
+          "reviewDate": "2021-02-17T03:18:58Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video shows a Russian fighter jet firing and the Ukrainian military exchanging fire in February 2022.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/arma-game-clip-ukraine/",
+          "title": "'ArmA 3' Game Clip Miscaptioned as Ukraine Invasion Footage",
+          "reviewDate": "2022-02-24T07:58:24Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A fired department store Santa gained revenge on his former employer by spelling out a crude message in lights.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/harrods-santa/",
+          "title": "Did a Fired Santa Send an Obscene Message to Harrods?",
+          "reviewDate": "2010-12-21T04:00:00Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A Facebook Live video shows careless food waste at a Celina, Ohio Walmart.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/food-waste-walmart/",
+          "title": "FACT CHECK: Does a Video Show Needlessly Wasted Food at an Ohio Walmart?",
+          "reviewDate": "2017-11-13T04:42:49Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Thanks to lobbying, Florida homeowners were unable to use solar panels during Irma to generate electricity.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/is-it-illegal-florida-power-home-solar-storm/",
+          "title": "FACT CHECK: Is It Illegal in Florida to Power Your Home With Solar After a Storm Because of Lobbying?",
+          "reviewDate": "2017-09-25T12:05:34Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows columns of tanks taking part in President John Kennedy's inaugural parade.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/jfk-inaugural-parade-tanks/",
+          "title": "Did JFK's Inaugural Parade Include Columns of Tanks?",
+          "reviewDate": "2019-07-08T10:59:06Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Uber increases ride prices for customers with low phone batteries.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/uber-phone-surge-pricing/",
+          "title": "Uber Increases Prices for Customers with Low Phone Batteries?",
+          "reviewDate": "2024-11-18T06:00:03Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Dandelion root can kill 98 percent of cancer cells in 48 hours.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/dandelion-kills-cancer/",
+          "title": "Dandelion Root Kills 98% of Cancer Cells in 48 Hours?",
+          "reviewDate": "2016-09-29T05:43:48Z",
+          "textualRating": "Mostly False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Famed director Steven Spielberg got his start by sneaking into Universal Studios and commandeering an unoccupied office.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/spielberg-universal/",
+          "title": "Did Steven Spielberg Get His Start by Sneaking Into an Empty Universal Studios Office?",
+          "reviewDate": "2003-11-17T19:43:22Z",
+          "textualRating": "Mostly False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The famous quote \"First they ignore you, then they laugh at you, then they fight you, then you win<U+201D> originated with Mahatma Gandhi.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/first-they-ignore-you/",
+          "title": "'First They Ignore You, Then They Laugh at You' Quote Isn't Gandhi's",
+          "reviewDate": "2016-03-01T04:51:42Z",
+          "textualRating": "Incorrect Attribution",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In February 2020, U.S. President Donald Trump enforced a complete ban on travel from mainland China, a signature policy move that helped save many lives from the spread of COVID-19 in the U.S.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-ban-travel-china-pandemic/",
+          "title": "Did Trump Ban All Travel From China at the Start of the Pandemic?",
+          "reviewDate": "2020-09-22T08:01:52Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "U.S. Vice President Kamala Harris instructed the National Guard to fill a plane with supplies for hurricane victims so she could use it for a photo op, and the plane's supplies were never delivered to victims.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/harris-hurricane-relief-plane/",
+          "title": "Harris Didn't Have Photo Op with Supply Plane Containing Hurricane Aid That Wasn't Delivered",
+          "reviewDate": "2024-10-14T16:41:08Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video shows two Muslim men threatening people with a stun gun after seeing bikini-clad women.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/muslim-stun-gun-bikini-pool/",
+          "title": "Muslims Threaten Bikini-Clad Women with Stun Gun",
+          "reviewDate": "2016-05-30T17:00:00Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A woman's IQ skyrocketed to an historic 220 after she drank sperm or semen for a year.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/woman-develops-iq-of-220-after-drinking-sperm-every-day-for-a-year/",
+          "title": "Woman Develops IQ of 220 After Drinking Sperm Every Day for a Year",
+          "reviewDate": "2016-11-21T05:23:22Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Glurge says, \"Think before you judge.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/two-tough-to-glurge/",
+          "title": "Two Questions",
+          "reviewDate": "2000-07-13T01:05:54Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Michael Moore has endorsed Donald Trump for president.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/michael-moore-endorsed-donald-trump/",
+          "title": "Michael Moore Endorsed Donald Trump?",
+          "reviewDate": "2016-10-26T01:05:52Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The Department of Defense initially denied a request by D.C. officials to deploy the National Guard at the U.S. Capitol as it was breached by a pro-Trump mob seeking to prevent the certification of the 2020 presidential election.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/national-guard-capitol-riots/",
+          "title": "Were Requests To Deploy National Guard Initially Denied During Capitol Riots?",
+          "reviewDate": "2021-01-06T10:02:30Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "During an interview, presumed U.S. Democratic 2020 presidential nominee Joe Biden asked a news reporter, <U+201C>Are you a junkie?<U+201D>",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/joe-biden-ask-reporter-junkie/",
+          "title": "Did Joe Biden Ask a Reporter, 'Are You a Junkie'?",
+          "reviewDate": "2020-08-07T08:04:29Z",
+          "textualRating": "Correct Attribution",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "U.S. President Joe Biden ordered the FBI to make unannounced \"knock and talk\" visits to the homes of over 100,000 supporters of former U.S. President Donald Trump.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/biden-fbi-home-visits/",
+          "title": "Did Biden Order FBI to Make Unannounced Home Visits to Over 100K Trump Supporters?",
+          "reviewDate": "2023-10-03T11:33:46Z",
+          "textualRating": "Unfounded",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Donald Trump divorced Ivana Trump because her breast implants were imperfect, and he leaked that information to New York tabloids while they were married.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-divorce-breast-implants/",
+          "title": "Donald Trump Divorced Ivana Because Her Breast Implants Felt Wrong?",
+          "reviewDate": "2016-10-11T06:17:13Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In a 2018 rally, President Trump compared his mouth to Elton John<U+2019>s organ, adding that the brain is <U+201C>hopefully attached to the mouth.<U+201D>",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-mouth-musical-instrument/",
+          "title": "Did Trump Refer to His Mouth as a Musical Instrument 'Hopefully' Attached to the Brain?",
+          "reviewDate": "2018-07-06T05:48:21Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A sad story plays out in the background of the 2001 movie \"Shrek\" in which the Mama Bear character is killed and turned into a rug.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/shrek-mama-bear-rug/",
+          "title": "In 'Shrek,' Did Mama Bear Become a Rug?",
+          "reviewDate": "2021-07-01T07:50:52Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Starbucks offered coupons exclusively to customers of \"African-American heritage.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/starbucks-coupon-for-black-customers-only/",
+          "title": "Is Starbucks Offering Coupons for Black Customers Only?",
+          "reviewDate": "2018-04-18T03:47:00Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Adolf Hitler said that the best way to control a people is to \"take a little of their freedom at a time.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/hitler-control-quote/",
+          "title": "Adolf Hitler on How to 'Take Control Over a People'",
+          "reviewDate": "2016-01-11T02:34:52Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A person's intelligence is genetically determined by the mother alone.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/intelligence-is-inherited-only-from-your-mother/",
+          "title": "Intelligence Is Inherited Only from Your Mother?",
+          "reviewDate": "2016-10-11T07:37:41Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph genuinely shows the gravesites of a Catholic wife and Protestant husband, situated in separate cemeteries because the couple was not permitted to be buried together.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/catholic-protestant-gravesites/",
+          "title": "Photo Shows Graves of Protestant Husband and Catholic Wife Not Allowed to Be Buried Together?",
+          "reviewDate": "2024-05-27T06:00:04Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph authentically depicts then-British Prime Minister Winston Churchill visiting the White House in the U.S. during World War II wearing a <U+201C>siren-suit.<U+201D>",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/churchill-siren-suit-white-house/",
+          "title": "Photo of Churchill visiting White House in 'siren-suit' during WWII is authentic",
+          "reviewDate": "2025-03-10T06:00:03Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A set of photographs accurately depict the number of New England Patriots players in attendance at a White House ceremony in 2015 and 2017.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/patriots-white-house-attendance/",
+          "title": "FACT CHECK: More New England Patriots Players Attended White House Super Bowl Ceremony in 2015 than 2017?",
+          "reviewDate": "2017-04-20T03:46:17Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Symptoms of the respiratory condition known as asthma were once treated with cigarettes.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/asthma-cigarettes/",
+          "title": "Yes, Cigarettes Were Once Used to Treat Asthma",
+          "reviewDate": "2021-06-11T03:08:48Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Voting in the 2020 presidential election took place after polls closed.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/vote-after-polls-closed-2020/",
+          "title": "Did Americans Vote After Polls Closed in the 2020 Election?",
+          "reviewDate": "2020-11-20T05:57:44Z",
+          "textualRating": "Mostly False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A Florida judge ruled that the government can ban vegetable gardens because they're \"ugly.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/judge-bans-vegetable-gardens/",
+          "title": "Judge Rules the Government Can Ban Vegetable Gardens",
+          "reviewDate": "2016-09-16T03:06:07Z",
+          "textualRating": "Mostly False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In November 2025, a 91-year-old woman was arrested for stealing her husband's heart medication from a pharmacy because they could no longer afford it.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/91-year-old-arrested-medicine/",
+          "title": "Was a 91-year-old woman arrested after stealing pricey heart medication for her husband?",
+          "reviewDate": "2025-11-14T18:30:04Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Photographs show children sent through the mail.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/surface-male/",
+          "title": "Were Children Once Sent Through the U.S. Mail?",
+          "reviewDate": "2014-01-07T18:01:00Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Australia<U+2019>s oldest man knits tiny sweaters for injured penguins.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/knitting-penguin-sweaters/",
+          "title": "Does Australia's Oldest Man Knit Sweaters for Injured Penguins?",
+          "reviewDate": "2021-02-27T02:00:41Z",
+          "textualRating": "Outdated",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows evangelical Liberty University president Jerry Falwell, Jr. posing next to a woman with his pants unzipped.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/jerry-falwell-unzipped/",
+          "title": "Does a Photograph Show Jerry Falwell, Jr. with His Pants Unzipped?",
+          "reviewDate": "2020-08-07T09:41:14Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Kansas City Chiefs quarterback and Super Bowl LVII MVP Patrick Mahomes was caught taking male enhancement supplements.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/patrick-mahomes-drug-cheating-allegations-espn-erexo-plus/",
+          "title": "New Mahomes 'Cheating Allegations' Rumor Falsely Claims He Took Male Enhancement Pills",
+          "reviewDate": "2023-02-20T16:04:25Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "There is a secret Obama administration plan for a federal takeover of local police forces via Justice Department consent decrees.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/un-backs-secret-obama-takeover-of-police/",
+          "title": "UN Backs Secret Obama Takeover of Police",
+          "reviewDate": "2016-08-05T09:52:19Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Weapons-wielding clowns from the U.S. invaded Canada and murdered 23 victims.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/scary-clowns-kill-23-people-in-canada/",
+          "title": "Did Scary Clowns Kill 23 People in Canada?",
+          "reviewDate": "2016-10-04T03:40:06Z",
+          "textualRating": "Labeled Satire",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Shipping and technology company Amazon sprays its boxes with chemicals that have been shown to cause chemical burns in some pets.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/amazon-spray-boxes-chemicals/",
+          "title": "Does Amazon Spray Boxes With Chemicals Dangerous to Pets?",
+          "reviewDate": "2020-12-30T07:02:00Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A law professor is working to take Donald Trump's election win away by appealing to electoral college voters.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/harvard-professor-wants-electoral-college-to-reject-trump/",
+          "title": "Harvard Professor Wants Electoral College to Reject Trump",
+          "reviewDate": "2016-12-15T12:22:24Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "An intern at a prestigious law firm sent an embarrassing message to multiple co-workers",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/skadden-on-thin-ice/",
+          "title": "Did an Intern at a Prestigious Law Firm Send This Embarrassing Email?",
+          "reviewDate": "2003-06-21T22:40:10Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Elon Musk posted on X in January 2024, regarding aviation hiring, \"It will take an airplane crashing and killing hundreds of people for them to change this crazy policy of DIE.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/musk-airplane-crashing-dei/",
+          "title": "Yes, Musk Once Posted It Would Take Airplane Crash To End 'Crazy' DEI Hiring Policy",
+          "reviewDate": "2025-01-31T15:48:40Z",
+          "textualRating": "Correct Attribution",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The 9/11 Memorial & Museum and the World War II Memorial, both in New York state, were vandalized during Black Lives Matter protests in the spring of 2020.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/911-wwii-memorial-vandalized/",
+          "title": "Were 9/11 and WWII Memorials Vandalized During Protests?",
+          "reviewDate": "2020-07-01T07:07:08Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video shows two helicopters escorting a UFO over Durham, Connecticut, in January 2022.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/video-helicopters-escorting-ufo/",
+          "title": "No, This Video Doesn't Show 2 Helicopters Escorting a UFO",
+          "reviewDate": "2022-02-06T01:00:00Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Under former U.S. President Donald Trump, Congress passed a law that gives outgoing presidential administrations control of American armed forces after Inauguration Day, for up to 60 days.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/military-trump-60-days/",
+          "title": "Does Trump Control US Military for 60 Days After Leaving Office?",
+          "reviewDate": "2021-02-12T07:26:02Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Mr. Monopoly, the mascot of the board game Monopoly, has never worn a monocle.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/monopoly-monocle-uncle-pennybags/",
+          "title": "Mr. Monopoly Never Wore a Monocle?",
+          "reviewDate": "2024-10-02T04:00:02Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In April 2023, Twitter changed its name to \"Titter.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/twitter-logo-titter/",
+          "title": "Is Twitter's New Name 'Titter'?",
+          "reviewDate": "2023-04-10T13:28:34Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Wells Fargo and Chase are invested in the Dakota Access Pipeline.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/chase-and-wells-fargo-among-banks-financing-dakota-pipeline/",
+          "title": "Chase and Wells Fargo Among Banks Financing Dakota Pipeline?",
+          "reviewDate": "2016-11-30T08:09:26Z",
+          "textualRating": "Mostly True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A woman was arrested on suspicion of stealing a pumpkin from a store and hiding it in her vagina.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/woman-arrested-pumpkin/",
+          "title": "Was a Woman Arrested for Stealing a Pumpkin and Hiding it in Her Vagina?",
+          "reviewDate": "2019-11-04T06:36:49Z",
+          "textualRating": "Labeled Satire",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Photographs show an 1890 gravestone with an anti-Democratic epitaph.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/grave-statement-2/",
+          "title": "FACT CHECK: Does This Photograph Show an Anti-Democratic Gravestone?",
+          "reviewDate": "2010-11-01T23:03:00Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A squirrel in a rural Colorado town tested positive for bubonic plague in July 2020.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/colorado-squirrel-bubonic-plague/",
+          "title": "Did a Colorado Squirrel Test Positive for Bubonic Plague?",
+          "reviewDate": "2020-07-15T01:27:20Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "As Minnesota governor, Tim Walz signed a law allowing babies born alive after failed abortions to be left to die.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/tim-walz-born-alive-abortion-bill/",
+          "title": "Tim Walz Didn't Sign Bill Allowing Babies Born Alive After Failed Abortion to Die",
+          "reviewDate": "2024-10-04T16:48:49Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph shows an Antifa-issued credit card.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/antifa-credit-card/",
+          "title": "Is This an Antifa Credit Card?",
+          "reviewDate": "2020-06-13T01:47:14Z",
+          "textualRating": "Labeled Satire",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A screenshot circulating online authentically depicted the criminal record of Renee Nicole Good, the 37-year-old woman fatally shot by an Immigration and Customs Enforcement officer in Minneapolis in early January 2026.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/renee-good-criminal-record/",
+          "title": "Beware of this image allegedly showing Renee Good's criminal record",
+          "reviewDate": "2026-01-12T15:35:24Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Young people are growing \"horns\" in the base of their skulls from looking down at cellphone screens.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/cell-phones-horns-skulls/",
+          "title": "Are Cellphones Causing Horns to Grow From Young People's Skulls?",
+          "reviewDate": "2019-06-24T10:13:49Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Ronald Reagan won the 1980 presidential election in a landslide despite trailing Jimmy Carter in public opinion polls two weeks earlier, so polls cannot be trusted to predict election results.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/carter-reagan-polls/",
+          "title": "Ronald Reagan Beat Jimmy Carter in a Landslide Despite Trailing 6% in Polls?",
+          "reviewDate": "2016-10-23T04:16:54Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The eight largest single-day drops in the Dow Jones Industrial Average have occurred under the administration of U.S. President Donald Trump.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/largest-stock-drops-trump/",
+          "title": "Did the 8 Largest Single-Day Stock Drops Occur Under Trump?",
+          "reviewDate": "2020-02-28T03:31:57Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Nearly 32 years after the death of Nirvana frontman Kurt Cobain, a forensic study concluded he died by homicide, not suicide.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/kurt-cobain-suicide-article/",
+          "title": "Unpacking study claiming Kurt Cobain's death was homicide",
+          "reviewDate": "2026-02-17T03:00:06Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Melania Trump has a degree in design and architecture from a Slovenia university.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/melania-trump-architecture-degree/",
+          "title": "Melania Trump's College Degree",
+          "reviewDate": "2016-07-19T12:29:38Z",
+          "textualRating": "Unproven",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Videos show Amber Heard pulling a pill or some other small object from behind her ear and popping it in her mouth during the defamation trial brought by Johnny Depp.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/amber-heard-behind-ear-eat/",
+          "title": "Did Amber Heard Pull Pills from Behind Her Ear and Eat Them?",
+          "reviewDate": "2022-05-25T02:51:57Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video depicts a Muslim woman fraudulently using food stamps to purchase soda to resell at her store.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/muslim-soda-food-stamps/",
+          "title": "Muslim Woman Buys Soda with Food Stamps to Resell?",
+          "reviewDate": "2016-09-30T07:31:54Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "In March 2025, U.S. Immigration and Customs Enforcement (ICE) agents arrested and detained Palestinian activist Mahmoud Khalil, a lawful permanent resident of the U.S.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/ice-arrested-deported-mahmoud-khalil/",
+          "title": "Yes, ICE arrested Palestinian activist Mahmoud Khalil, a lawful permanent resident of US",
+          "reviewDate": "2025-03-11T14:17:01Z",
+          "textualRating": "True",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Coca-Cola and Nestle are negotiating with the Brazilian government to privatize the Guarani Aquifier in South America.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/nestle-coca-cola-trying-to-privatize-guarani-aquifer-in-south-america/",
+          "title": "FACT CHECK: Are Nestle and Coca-Cola Trying to Privatize a South American Aquifer?",
+          "reviewDate": "2018-03-06T06:15:44Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video shows \"pandogs\" <U+2014> a real species bred from pandas and dogs.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/pandog-real-species/",
+          "title": "Is the 'Pandog' a Real Species Bred from Pandas and Dogs?",
+          "reviewDate": "2024-03-30T16:00:05Z",
+          "textualRating": "Originated as Satire",
+          "languageCode": "en"
+        },
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/pandog-panda-dog-real/",
+          "title": "Is 'Pandog' a Real Hybrid Animal Bred from Dogs and Pandas?",
+          "reviewDate": "2024-04-04T04:00:04Z",
+          "textualRating": "Originated as Satire",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Donald Trump tweeted that his \"grandparents didn't come to America\" to see the country taken over by immigrants.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/donald-trump-fake-tweet/",
+          "title": "A Fake Tweet from Donald Trump",
+          "reviewDate": "2015-12-22T05:23:20Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A photograph that went viral in 2023 and 2024 authentically shows actor Chris Evans signing an artillery shell for the Israeli army that is intended to be used in Gaza.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/chris-evans-signing-bomb/",
+          "title": "Real Photo of Chris Evans Signing Israeli Bomb Intended for Gaza?",
+          "reviewDate": "2024-02-07T10:15:35Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "Ukrainian President Volodymr Zelenskyy said that \"we are ready to exchange Belgorod for Ukraine's membership in NATO.\"",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/zelenskyy-exchange-belgorod/",
+          "title": "Did Zelenskyy Say He Would 'Exchange' Belgorod for NATO Membership?",
+          "reviewDate": "2023-08-22T15:16:42Z",
+          "textualRating": "Correct Attribution",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "U.S. flags at the Capitol will fly at half-staff for President-elect Donald Trump's inauguration on Jan. 20, 2025, due to the death of former President Jimmy Carter.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/trump-inauguration-flags-half-staff/",
+          "title": "US Flags Will Be at Half-Staff During Trump's Inauguration?",
+          "reviewDate": "2024-12-30T14:56:19Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The federal government passed a law permitting police officers to shoot dogs if they bark or move.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes.com",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/federal-judge-rule-police-can-legally-shoot-kill-dogs/",
+          "title": "Did a Federal Judge Rule Police Can Legally Shoot and Kill Dogs?",
+          "reviewDate": "2016-12-28T08:51:30Z",
+          "textualRating": "Mixture",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "A video authentically showed the final moments before India Air Flight AI-171 crashed in Ahmedabad on June 12, 2025.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/india-video-crash/",
+          "title": "Watch out for video claiming to show Air India plane's final moments before Ahmedabad crash",
+          "reviewDate": "2025-06-12T10:10:11Z",
+          "textualRating": "Miscaptioned",
+          "languageCode": "en"
+        }
+      ]
+    },
+    {
+      "text": "The U.S. Supreme Court has ruled that motorists need not have licenses to drive vehicles on public roads.",
+      "claimReview": [
+        {
+          "publisher": {
+            "name": "Snopes",
+            "site": "snopes.com"
+          },
+          "url": "https://www.snopes.com/fact-check/supreme-court-rules-drivers-licenses-unnecessary/",
+          "title": "Do You Need a Driver's License to Legally Operate a Car on Public Roads?",
+          "reviewDate": "2015-07-24T01:52:15Z",
+          "textualRating": "False",
+          "languageCode": "en"
+        }
+      ]
+    }
+  ],
+  "nextPageToken": "CLwF"
+}
+
